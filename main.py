@@ -3,8 +3,8 @@
 
 The make.fun gate for this bounty accepts UTF-8 text of 1 to 280
 characters, not only whitespace. The entry itself must be exactly one
-single emoji and nothing else: one low-battery emoji (U+1FAAB) showing
-a wallet running on empty today.
+single emoji and nothing else: one drop-of-blood emoji (U+1FA78)
+showing a wallet bleeding out today.
 
 This program reads the emoji from the entry.txt beside it, checks it
 against that gate, writes it to /output/entry.txt and reads the file
@@ -15,7 +15,7 @@ checked.
 import sys
 from pathlib import Path
 
-EXPECTED = "\U0001FAAB"  # 🪫 LOW BATTERY: the wallet is at 1%.
+EXPECTED = "\U0001FA78"  # 🩸 DROP OF BLOOD: the wallet is bleeding.
 SOURCE = Path(__file__).with_name("entry.txt")
 OUTPUT = Path("/output/entry.txt")
 FALLBACK = Path(__file__).with_name("output") / "entry.txt"
@@ -50,7 +50,7 @@ def check(emoji: str) -> None:
     if len(emoji) != 1:
         problems.append(f"entry is {len(emoji)} characters, must be exactly 1")
     if emoji != EXPECTED:
-        problems.append("entry is not the low-battery emoji")
+        problems.append("entry is not the drop-of-blood emoji")
     if len(emoji.encode("utf-8")) != 4:
         # Ties go to the smaller text: a VS16 or ZWJ variant of the same
         # look would cost bytes and lose tie-breaks, so refuse it here.
