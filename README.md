@@ -1,0 +1,3 @@
+[![make.fun competition](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/PandiChang/one-emoji-1203/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/PandiChang/one-emoji-1203/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
